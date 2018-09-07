@@ -1,0 +1,1 @@
+When checking in files from the master branch to your local repo, make sure to right click on the .uproject file and regenerate the visual studio files.
